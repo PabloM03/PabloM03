@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="Pablo Montero, Software Engineer. Backend, Automation, Systems">
+  <rect width="1200" height="300" rx="14" fill="#030a17"/>
+  <g fill="none" stroke="#3a5273" stroke-width="1.5">
+    <rect x="1010" y="96" width="140" height="104" fill="#07131f"/>
+    <rect x="880" y="212" width="150" height="58" fill="#07131f"/>
+    <path d="M868 300V252Q868 244 876 244H880"/>
+    <path d="M1030 252H1062Q1070 252 1070 244V184Q1070 176 1078 176H1200"/>
+    <path d="M930 212V176Q930 168 938 168H968Q976 168 976 160V68Q976 60 984 60H1112Q1120 60 1120 52V0"/>
+  </g>
+  <path d="M955 212V146Q955 138 963 138H1072Q1080 138 1080 130V40Q1080 32 1088 32H1200" fill="none" stroke="#36e4f5" stroke-width="2"/>
+  <g font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif">
+    <text x="70" y="130" font-size="62" font-weight="700" fill="#ffffff" textLength="640" lengthAdjust="spacing">PABLO MONTERO</text>
+    <text x="72" y="174" font-size="26" fill="#b9d2f5" textLength="430" lengthAdjust="spacing">SOFTWARE ENGINEER</text>
+    <rect x="72" y="200" width="78" height="5" fill="#36e4f5"/>
+    <text x="72" y="246" font-size="23" fill="#ffffff">Backend  /  Automation  /  Systems</text>
+  </g>
+</svg>
